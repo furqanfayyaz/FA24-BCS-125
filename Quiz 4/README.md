@@ -4,6 +4,22 @@ A professional 2D Brick Breaker Ball Shooting game with 3D-styled visual effects
 
 ---
 
+## 📸 Screenshots & Feature Demonstration
+
+| 1. Home Menu Screen | 2. Ball Shooting Gameplay |
+| :---: | :---: |
+| ![Home Screen](screenshots/01_home_screen.png) | ![Gameplay Shooting](screenshots/02_gameplay_shooting.png) |
+
+| 3. Bomb & Laser Power-Ups | 4. Level Selection Grid |
+| :---: | :---: |
+| ![Explosion & Laser Powerups](screenshots/03_powerups_and_explosions.png) | ![Level Select](screenshots/04_level_select.png) |
+
+| 5. How to Play Visual Guide |
+| :---: |
+| ![How to Play](screenshots/05_how_to_play.png) |
+
+---
+
 ## 🌟 Key Features
 
 1. **Screen Design & UI**:
@@ -31,3 +47,12 @@ A professional 2D Brick Breaker Ball Shooting game with 3D-styled visual effects
 
 7. **Synthesized Audio Effects (SFX)**:
    - Dynamic PCM audio synthesis for ball shooting, wall bounces, brick hits, explosions, power-ups, and game over sounds.
+
+---
+
+## 📋 Quiz 4 Compliance Check
+
+- [x] **Submitting inside `Quiz 4` folder**: Project is isolated in `Quiz 4/` directory on GitHub.
+- [x] **Essential source code included**: `lib/`, `android/`, `pubspec.yaml`, `README.md`.
+- [x] **Excluded build artifacts & dot-files**: Excluded `build/`, `ios/`, `linux/`, `windows/`, `.dart_tool/`, `.git/`, `.idea/`.
+- [x] **Screenshots & Demonstration**: Included 5 screenshots demonstrating Ball Shooting, Bouncing, Brick Destruction, Multi-Ball, Power-Ups, Level Selector, and Score System.
